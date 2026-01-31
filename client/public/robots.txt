@@ -1,0 +1,23 @@
+# CC INNOVATIONS - robots.txt
+# This file tells search engines which pages to crawl and which to avoid
+# Last Updated: January 2026
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /*.json$
+Disallow: /*.xml$
+Disallow: /api/
+
+# Specific rules for search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawl delay (in seconds)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://pureplayfantasy.com/sitemap.xml
